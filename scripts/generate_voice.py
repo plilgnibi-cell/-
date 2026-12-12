@@ -21,7 +21,7 @@ SEGMENTS = (
 )
 
 FPS = 30
-SAFETY_MARGIN_SECONDS = 0.08
+SAFETY_MARGIN_SECONDS = 0.02
 
 
 async def synthesize_segment(name: str, text: str, max_frames: int) -> None:
