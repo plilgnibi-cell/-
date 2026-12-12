@@ -461,7 +461,7 @@ export const TwoMinuteRule: React.FC = () => (
     <Sequence from={480} durationInFrames={120}>
       <Ending />
     </Sequence>
-    <Sequence from={12} durationInFrames={78}>
+    <Sequence from={8} durationInFrames={82}>
       <Audio src={staticFile("audio/intro.mp3")} volume={0.95} />
     </Sequence>
     <Sequence from={98} durationInFrames={112}>

@@ -8,10 +8,10 @@ from mutagen.mp3 import MP3
 ROOT = Path(__file__).resolve().parents[1]
 OUTPUT_DIR = ROOT / "remotion" / "public" / "audio"
 VOICE = "ar-IQ-BasselNeural"
-RATE_STEPS = ("+0%", "+5%", "+10%")
+RATE_STEPS = ("+0%", "+5%", "+10%", "+15%")
 
 SEGMENTS = (
-    ("intro", "تؤجل كل شيء؟ جرّب هذا.", 78),
+    ("intro", "تؤجل كل شيء؟ جرّب هذا.", 82),
     ("rule", "إذا كانت المهمة تأخذ أقل من دقيقتين، أنجزها الآن.", 112),
     ("bed", "رتّب سريرك.", 50),
     ("message", "رد على رسالة قصيرة.", 50),
@@ -33,9 +33,9 @@ async def synthesize_segment(name: str, text: str, max_frames: int) -> None:
         temporary = OUTPUT_DIR / f"{name}-{rate[1:-1]}.mp3"
         await edge_tts.Communicate(text, VOICE, rate=rate).save(str(temporary))
         duration = MP3(temporary).info.length
+        print(f"{name}: {duration:.2f}s at {rate}")
         if duration <= limit_seconds:
             temporary.replace(target)
-            print(f"{name}: {duration:.2f}s at {rate}")
             return
         temporary.unlink()
 
