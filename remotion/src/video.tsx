@@ -236,7 +236,7 @@ const Intro: React.FC = () => {
             قاعدة الدقيقتين
           </div>
         </Pop>
-        <Pop start={12}>
+        <Pop start={0}>
           <Headline size={91}>
             تؤجل كل شيء؟
             <br />
@@ -461,25 +461,25 @@ export const TwoMinuteRule: React.FC = () => (
     <Sequence from={480} durationInFrames={120}>
       <Ending />
     </Sequence>
-    <Sequence from={8} durationInFrames={82}>
+    <Sequence from={0} durationInFrames={90}>
       <Audio src={staticFile("audio/intro.mp3")} volume={0.95} />
     </Sequence>
-    <Sequence from={98} durationInFrames={112}>
+    <Sequence from={92} durationInFrames={118}>
       <Audio src={staticFile("audio/rule.mp3")} volume={0.95} />
     </Sequence>
-    <Sequence from={220} durationInFrames={50}>
+    <Sequence from={213} durationInFrames={57}>
       <Audio src={staticFile("audio/bed.mp3")} volume={0.95} />
     </Sequence>
-    <Sequence from={280} durationInFrames={50}>
+    <Sequence from={273} durationInFrames={57}>
       <Audio src={staticFile("audio/message.mp3")} volume={0.95} />
     </Sequence>
-    <Sequence from={340} durationInFrames={50}>
+    <Sequence from={333} durationInFrames={57}>
       <Audio src={staticFile("audio/cup.mp3")} volume={0.95} />
     </Sequence>
     <Sequence from={393} durationInFrames={84}>
       <Audio src={staticFile("audio/big-task.mp3")} volume={0.95} />
     </Sequence>
-    <Sequence from={490} durationInFrames={110}>
+    <Sequence from={483} durationInFrames={117}>
       <Audio src={staticFile("audio/ending.mp3")} volume={0.95} />
     </Sequence>
   </AbsoluteFill>
